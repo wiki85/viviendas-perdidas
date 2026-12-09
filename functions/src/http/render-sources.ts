@@ -82,6 +82,10 @@ export const SOURCES: SourceEntry[] = [
     cities: 'Sevilla, Málaga, Granada, Córdoba, Cádiz, Huelva, Jaén, Almería, Jerez y Marbella',
     links: [
       {
+        label: 'Ficha oficial de OpenRTA (Junta de Andalucía)',
+        url: 'https://www.juntadeandalucia.es/datosabiertos/portal/dataset/openrta',
+      },
+      {
         label: 'Dataset OpenRTA (datos.gob.es)',
         url: 'https://datos.gob.es/es/catalogo/a01002820-openrta',
       },

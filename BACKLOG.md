@@ -22,5 +22,4 @@ Mejoras identificadas y pendientes de implementar. Al completar una, muévela al
 
 - **Catálogo CAIB (Mallorca y Menorca):** declara refresco diario automático pero ambos GeoJSON llevan sin regenerarse desde el 07-08-2026. Si sigue congelado, reflejarlo en las fichas de `/fuentes`.
 - **Coordenadas de Barcelona (Open Data BCN):** el recurso declara frecuencia semanal pero su `last_modified` es del 21-05-2026; las altas HUT posteriores quedan sin coordenadas municipales hasta que se regenere.
-- **Licencia de OpenRTA:** la ficha de datos.gob.es declara como licencia el aviso legal de la Junta, sin CC BY explícita en los metadatos máquina. Verificar humanamente si la CC BY 4.0 que citamos sigue siendo la licencia vigente del dataset.
 - **Murcia, columna «Nº VIV»:** el listado del ITREM añadió esa columna (hoy siempre «1»). Si algún día declara más de una vivienda por fila, habría que leerla para no infracontar.
